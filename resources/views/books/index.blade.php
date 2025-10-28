@@ -33,11 +33,13 @@
           @csrf
           @method('DELETE')
           <input type="submit" class="btn btn-danger" value="Delete" onclick="return confirm('Are you sure?')">
+          <a class="btn btn-secondary" href="#">Edit</a>  
         </form>
       </td>
     </tr>
     @endforeach
   </table>
+
  
 {{$books->links()}}
 
